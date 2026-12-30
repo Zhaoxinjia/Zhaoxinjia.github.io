@@ -7,7 +7,7 @@ draft: false
 
 I am a Research Assistant Professor at the **Dalian Institute of Chemical Physics (DICP), Chinese Academy of Sciences**, working in the group of Prof. Guangyan Qing. I received my Ph.D. in condensed matter physics from the Institute of Physics, CAS (advisor: Prof. Xinghua Lu), and my B.S. in physics from Jilin University, School of Physics.
 
-My research focuses on **nanopore single-molecule sensing devices and biomedical analytical methods**. It includes PIToN-guided engineering of aerolysin pores for protein citrullination, molecular recognition of glycans and cisplatin–DNA adducts, and actively controlled platforms for repeated measurements of the same molecule. I combine molecular dynamics with finite-element simulation to interpret pore–molecule interactions and ionic-current signals.
+My research focuses on **nanopore single-molecule sensing**: high-sensitivity recognition of individual molecules, including protein modifications, glycan structures, and drug–DNA interactions; single-molecule motion control through molecular ping-pong; and molecular dynamics and finite-element simulation to understand sensing mechanisms.
 
 ## Highlights
 
