@@ -1,29 +1,35 @@
 ---
 title: "研究方向"
-description: "以 PIToN 模型指导纳米孔工程化，发展单分子重复测量与模拟解析机制，并建立纳米孔可靠定量的计量学框架。"
+description: "纳米孔单分子检测：高灵敏度单分子识别、分子乒乓运动控制、理论与模拟。"
 draft: false
 ---
 
-我的研究聚焦于**纳米孔单分子检测器件与生物医学分析方法**，围绕蛋白质翻译后修饰、糖链结构与药物–核酸相互作用，开展分子识别方法、检测平台与机理研究。核心目标是构建主动操控、可对**同一分子进行重复测量**的分析平台，并理解孔道化学与分子输运如何影响离子电流信号。
+本研究聚焦纳米孔单分子检测。纳米孔把单个分子的穿孔过程转化为离子电流信号。如何让这个信号准确识别分子、如何对同一个分子多次测量、以及信号背后的物理机制是什么，是这里追问的三个问题。
 
 ## 研究方向
 
 <a id="nanopore-sensing"></a>
 
-### 1. 纳米孔分子识别 {#molecular-recognition}
+### 1. 高灵敏度单分子识别 {#molecular-recognition}
 
-以 **PIToN 模型**指导气单胞菌溶素孔道工程化，实现蛋白质**瓜氨酸化修饰的亚道尔顿级单分子辨识**（已被 *Nature Communications* 接收）。发展中性糖链、唾液酸连接异构体及顺铂–DNA 加合物的检测方法，服务于蛋白质修饰分析、糖链结构解析与药物–核酸相互作用研究。
+利用工程化生物纳米孔识别结构差异极小的单个分子。工程化气溶素纳米孔实现了瓜氨酸化修饰的亚道尔顿级辨识（*Nature Communications*, 2026）。相关工作还包括中性糖链与 α2–8 连接唾液酸糖链的识别。
+
+代表作：[*Nature Communications* 2026](/zh/publications/#pub-25)；[*ACS Nano* 2024](/zh/publications/#pub-13)；[*J. Am. Chem. Soc.* 2026](/zh/publications/#pub-22)。
 
 {{< research-figure "recognition" >}}
 
-### 2. 单分子操控 {#single-molecule-manipulation}
+### 2. 分子乒乓单分子运动控制 {#single-molecule-manipulation}
 
-研制固态纳米孔核心检测模块和低电流离子记录系统，发展**分子乒乓操控及 FPGA 驱动仪器**。通过重复捕获，对同一分子进行多次测量，降低单次穿孔事件的随机波动，提高分子表征的一致性。
+单次穿孔快而噪声大。分子乒乓及时反转驱动电压，让同一个分子再次穿孔，使一个分子给出多次测量而不是一次。这一方向包括操控方法本身，以及背后的 FPGA 驱动仪器。
+
+代表作：[*Nano Letters* 2025](/zh/publications/#pub-19)；[*ACS Nano* 2024](/zh/publications/#pub-15)；[*Review of Scientific Instruments* 2024](/zh/publications/#pub-14)。
 
 {{< research-figure "manipulation" >}}
 
-### 3. 机制与理论 {#mechanistic-studies}
+### 3. 理论与模拟 {#mechanistic-studies}
 
-两套相互独立的计算模块，共同约束同一个测量。**分子动力学**解析孔道局部的化学环境——限域位阻、静电、氢键、范德华与疏水作用；**有限元（Poisson–Nernst–Planck）模拟**解析孔道内的输运与电场。二者不是前后处理关系，而是各自独立地与实测 ΔI、Δt 对照，并共同反哺孔道设计。在机制之外，我们进一步追问纳米孔测量何以成为*定量*测量：2026 年 *Chemical Science* Perspective 系统梳理了从事件计数走向可靠定量所需的测量关系、校准证据与不确定度评定。
+分子动力学模拟揭示孔道内部的微观识别机制，包括分子与孔壁之间的静电、氢键和范德华等相互作用。有限元模拟则揭示分子取向对离子电流的扰动作用。两种方法结合，把实测的电流信号与背后的分子行为联系起来，为理解传感机制提供依据。
+
+代表作：[*Small* 2022](/zh/publications/#pub-04)；[*Angew. Chem. Int. Ed.* 2025](/zh/publications/#pub-21)；[*Analytical Sensors* 2026，综述](/zh/publications/#pub-23)。
 
 {{< research-figure "mechanism" >}}
