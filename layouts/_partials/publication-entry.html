@@ -1,5 +1,5 @@
 {{ $p := .paper }}{{ $zh := eq .lang "zh" }}
-<li class="publication-entry" id="{{ $p.id }}">
+<li class="publication-entry" id="{{ $p.id }}" data-year="{{ $p.year }}" data-role="{{ $p.self_role }}" data-kind="{{ $p.kind }}" data-status="{{ $p.status }}">
 {{ $heading := cond (eq $p.status "published") "h4" "h3" }}{{ printf "<%s>" $heading | safeHTML }}{{ if and $p.self_role (eq $p.status "published") }}<span class="lead-marker" aria-label="{{ if $zh }}第一或通讯作者论文{{ else }}First or corresponding author paper{{ end }}">●</span> {{ end }}{{ if $p.doi }}<a href="https://doi.org/{{ $p.doi }}">{{ $p.title }}</a>{{ else }}{{ $p.title }}{{ end }}{{ printf "</%s>" $heading | safeHTML }}
 <p class="paper-authors">{{ range $i, $author := $p.short_authors }}{{ if $i }}, {{ end }}{{ if strings.Contains $author "Xinjia Zhao" }}<strong>{{ $author }}</strong>{{ else }}{{ $author }}{{ end }}{{ end }}</p>
 <p class="paper-details"><em>{{ $p.journal }}</em> · {{ $p.year }}{{ if eq $p.status "in_press" }} · <strong>{{ if $zh }}已接收 · 待刊{{ else }}Accepted · in press{{ end }}</strong>{{ end }}{{ if eq $p.kind "review" }} · {{ if $zh }}综述{{ else }}Review{{ end }}{{ else if eq $p.kind "perspective" }} · {{ if $zh }}观点文章{{ else }}Perspective{{ end }}{{ end }}{{ if $p.doi }} · <span class="doi-text">DOI: {{ $p.doi }}</span>{{ end }}</p>

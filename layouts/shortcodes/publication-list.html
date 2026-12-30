@@ -1,4 +1,17 @@
 {{ $lang := .Page.Lang }}{{ $zh := eq $lang "zh" }}
+<div class="pub-filters" role="group" aria-label="{{ if $zh }}论文筛选{{ else }}Filter publications{{ end }}">
+<button type="button" class="pub-chip is-active" data-filter="all" aria-pressed="true">{{ if $zh }}全部{{ else }}All{{ end }}</button>
+<button type="button" class="pub-chip" data-filter="lead" aria-pressed="false">{{ if $zh }}第一/通讯作者{{ else }}First / corresponding{{ end }}</button>
+<button type="button" class="pub-chip" data-filter="review" aria-pressed="false">{{ if $zh }}综述与观点{{ else }}Reviews &amp; perspective{{ end }}</button>
+<button type="button" class="pub-chip" data-filter="in_press" aria-pressed="false">{{ if $zh }}已接收待刊{{ else }}In press{{ end }}</button>
+<label class="pub-year-label">{{ if $zh }}年份{{ else }}Year{{ end }}
+<select class="pub-year-select" aria-label="{{ if $zh }}按年份筛选{{ else }}Filter by year{{ end }}">
+<option value="all">{{ if $zh }}全部年份{{ else }}All years{{ end }}</option>
+{{ $allYears := slice }}{{ range hugo.Data.publications }}{{ $allYears = $allYears | append .year }}{{ end }}
+{{ range sort (uniq $allYears) "value" "desc" }}<option value="{{ . }}">{{ . }}</option>{{ end }}
+</select></label>
+<span class="pub-count" aria-live="polite"></span>
+</div>
 {{ range slice "published" "in_press" "preprint" "under_review" }}
 {{ $status := . }}{{ $items := where hugo.Data.publications "status" $status }}
 {{ with $items }}
@@ -14,3 +27,31 @@
 {{ if eq $status "under_review" }}<p class="status-note">{{ if $zh }}以下稿件仍在审稿中，尚未接收或发表。期刊名称为原记录中的投稿信息。{{ else }}The following manuscript remains under review and has not been accepted or published. The journal name records the submission venue.{{ end }}</p>{{ end }}
 <ul class="publication-list">{{ range . }}{{ partial "publication-entry.html" (dict "paper" . "lang" $lang) }}{{ end }}</ul>
 {{ end }}</section>{{ end }}{{ end }}
+<script>
+(function(){
+var bar=document.querySelector('.pub-filters');if(!bar)return;
+var chips=bar.querySelectorAll('.pub-chip'),sel=bar.querySelector('.pub-year-select'),count=bar.querySelector('.pub-count');
+var zh=document.documentElement.lang.indexOf('zh')===0,filter='all';
+function match(e){
+ if(sel.value!=='all'&&e.dataset.year!==sel.value)return false;
+ if(filter==='lead')return !!e.dataset.role;
+ if(filter==='review')return e.dataset.kind==='review'||e.dataset.kind==='perspective';
+ if(filter==='in_press')return e.dataset.status==='in_press';
+ return true;}
+function apply(){
+ var n=0;
+ document.querySelectorAll('.publication-entry').forEach(function(e){var show=match(e);e.hidden=!show;if(show)n++;});
+ document.querySelectorAll('.publication-list').forEach(function(ul){
+   var any=ul.querySelector('.publication-entry:not([hidden])');
+   ul.hidden=!any;
+   var h=ul.previousElementSibling;
+   if(h&&h.classList.contains('publication-year'))h.hidden=!any;});
+ document.querySelectorAll('.publication-group').forEach(function(g){
+   g.hidden=!g.querySelector('.publication-entry:not([hidden])');});
+ count.textContent=zh?('共 '+n+' 篇'):(n+(n===1?' paper':' papers'));}
+chips.forEach(function(c){c.addEventListener('click',function(){
+ chips.forEach(function(x){x.classList.remove('is-active');x.setAttribute('aria-pressed','false');});
+ c.classList.add('is-active');c.setAttribute('aria-pressed','true');filter=c.dataset.filter;apply();});});
+sel.addEventListener('change',apply);apply();
+})();
+</script>

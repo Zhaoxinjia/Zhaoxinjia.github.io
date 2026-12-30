@@ -232,3 +232,22 @@ a:focus-visible, button:focus-visible, [tabindex]:focus-visible { outline: 2px s
 .post-content .patent-entry p { margin:6px 0; }
 .patent-inventors { font-size:15px; }
 .patent-number { font-variant-numeric:tabular-nums; overflow-wrap:anywhere; }
+
+/* Stage 2: publication filters and mobile polish. */
+.pub-filters { display:flex; flex-wrap:wrap; align-items:center; gap:10px; margin:28px 0 8px; }
+.pub-chip { min-height:44px; padding:8px 18px; border:1px solid var(--border); border-radius:999px; background:var(--entry); color:var(--content); font-size:15px; cursor:pointer; }
+.pub-chip:hover { border-color:var(--accent); color:var(--primary); }
+.pub-chip.is-active { background:var(--accent); border-color:var(--accent); color:var(--theme); font-weight:650; }
+.pub-year-label { display:inline-flex; align-items:center; gap:8px; font-size:15px; color:var(--secondary); }
+.pub-year-select { min-height:44px; padding:8px 12px; border:1px solid var(--border); border-radius:999px; background:var(--entry); color:var(--primary); font-size:15px; }
+.pub-count { margin-inline-start:auto; font-size:14px; color:var(--secondary); font-variant-numeric:tabular-nums; }
+.publication-entry[hidden], .publication-list[hidden], .publication-year[hidden], .publication-group[hidden] { display:none; }
+@media (max-width:600px) {
+ .pub-filters { gap:8px; }
+ .pub-chip { padding:8px 14px; font-size:14px; }
+ .pub-count { margin-inline-start:0; width:100%; }
+ .publication-entry h3, .publication-entry h4 { font-size:17px; }
+ .publication-entry .paper-authors, .publication-entry .paper-details { font-size:14px; line-height:1.65; }
+ .post-content .publication-entry { padding-bottom:18px; margin-bottom:18px; }
+}
+@media print { .pub-filters { display:none; } }
