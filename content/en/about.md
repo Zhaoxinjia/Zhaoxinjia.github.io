@@ -11,7 +11,7 @@ My research focuses on **nanopore single-molecule sensing devices and biomedical
 
 ## Highlights
 
-- **24** published papers, **7** as first, co-first, or corresponding author, plus **1 accepted manuscript in press**
+- **25** published papers, **8** as first, co-first, or corresponding author, plus **1 accepted manuscript in press**
 - **5** Chinese invention patent applications, **3** granted
 - First Prize, Science and Technology Award of the China Association for Instrumental Analysis (CAIA), 2025
 - Liaoning "Xingliao Yingcai" Postdoctoral Reserve Program, 2024

@@ -3,8 +3,8 @@
     "id": "pub-25",
     "status": "in_press",
     "citation": {
-      "en": "<u><strong>Xinjia Zhao</strong></u>#, Jiarong Zhang#, Juanjuan Zhao#, Wei Yong, Zeyuan Zhao, Minmin Li, Yuchen Cao, Wenjing Sun, Jing Wang, Dongdong Wang, Jiaqi Li, Kuoxi Xu, Yangyang Bian, Guangyan Qing*. Sub-dalton discrimination of citrullination by a semi-rationally designed aerolysin nanopore. <em>Nat. Commun.</em>, 2026 (in press).",
-      "zh": "<u><strong>Xinjia Zhao</strong></u>#, Jiarong Zhang#, Juanjuan Zhao#, Wei Yong, Zeyuan Zhao, Minmin Li, Yuchen Cao, Wenjing Sun, Jing Wang, Dongdong Wang, Jiaqi Li, Kuoxi Xu, Yangyang Bian, Guangyan Qing*. Sub-dalton discrimination of citrullination by a semi-rationally designed aerolysin nanopore. <em>Nat. Commun.</em>, 2026（已接收，待刊）."
+      "en": "<u><strong>Xinjia Zhao</strong></u>#, Jiarong Zhang#, Juanjuan Zhao#, Wei Yong, Zeyuan Zhao, Minmin Li, Yuchen Cao, Wenjing Sun, Jing Wang, Dongdong Wang, Jiaqi Li, Kuoxi Xu, Yangyang Bian*, Guangyan Qing*. Sub-dalton discrimination of citrullination by an engineered aerolysin nanopore. <em>Nat. Commun.</em>, 2026 (in press). <a class=\"doi-link\" href=\"https://doi.org/10.1038/s41467-026-81222-z\" target=\"_blank\" rel=\"noopener\">DOI&#8599;</a>",
+      "zh": "<u><strong>Xinjia Zhao</strong></u>#, Jiarong Zhang#, Juanjuan Zhao#, Wei Yong, Zeyuan Zhao, Minmin Li, Yuchen Cao, Wenjing Sun, Jing Wang, Dongdong Wang, Jiaqi Li, Kuoxi Xu, Yangyang Bian*, Guangyan Qing*. Sub-dalton discrimination of citrullination by an engineered aerolysin nanopore. <em>Nat. Commun.</em>, 2026（已接收，待刊）. <a class=\"doi-link\" href=\"https://doi.org/10.1038/s41467-026-81222-z\" target=\"_blank\" rel=\"noopener\">DOI&#8599;</a>"
     },
     "source": "Original content/en/publications.md and content/zh/publications.md, entry 1",
     "authors": [
@@ -20,13 +20,13 @@
       "Dongdong Wang",
       "Jiaqi Li",
       "Kuoxi Xu",
-      "Yangyang Bian",
+      "Yangyang Bian*",
       "Guangyan Qing*"
     ],
-    "title": "Sub-dalton discrimination of citrullination by a semi-rationally designed aerolysin nanopore.",
+    "title": "Sub-dalton discrimination of citrullination by an engineered aerolysin nanopore.",
     "journal": "Nat. Commun.",
     "year": 2026,
-    "doi": "",
+    "doi": "10.1038/s41467-026-81222-z",
     "self_role": "cofirst",
     "kind": "research",
     "short_authors": [
@@ -38,11 +38,44 @@
       "Minmin Li",
       "et al."
     ],
-    "status_source": "Author-provided English and Chinese CVs, received 2026-10-30: in press / 接收. No DOI supplied.",
+    "status_source": "Author-provided update 2026-12-30: accepted, in press, title revised, DOI 10.1038/s41467-026-81222-z, Yangyang Bian and Guangyan Qing corresponding authors.",
     "summary": {
       "en": "PIToN-guided aerolysin engineering enables sub-dalton single-molecule discrimination of protein citrullination.",
       "zh": "提出 PIToN 纳米孔工程化模型，实现蛋白质瓜氨酸化修饰的亚道尔顿级单分子辨识。"
     }
+  },
+  {
+    "id": "pub-26",
+    "status": "published",
+    "citation": {
+      "en": "<u><strong>Xinjia Zhao</strong></u>, Jiarong Zhang, Xinghua Lu, Haijuan Qin, Guangyan Qing*. From event counts to reliable quantification: Metrological challenges in nanopore sensing. <em>Chem. Sci.</em>, 2026. <a class=\"doi-link\" href=\"https://doi.org/10.1039/D6SC07988A\" target=\"_blank\" rel=\"noopener\">DOI&#8599;</a>",
+      "zh": "<u><strong>Xinjia Zhao</strong></u>, Jiarong Zhang, Xinghua Lu, Haijuan Qin, Guangyan Qing*. From event counts to reliable quantification: Metrological challenges in nanopore sensing. <em>Chem. Sci.</em>, 2026. <a class=\"doi-link\" href=\"https://doi.org/10.1039/D6SC07988A\" target=\"_blank\" rel=\"noopener\">DOI&#8599;</a>"
+    },
+    "source": "RSC Chemical Science article page, published 2026-12-23, retrieved 2026-12-30",
+    "authors": [
+      "Xinjia Zhao",
+      "Jiarong Zhang",
+      "Xinghua Lu",
+      "Haijuan Qin",
+      "Guangyan Qing*"
+    ],
+    "title": "From event counts to reliable quantification: Metrological challenges in nanopore sensing.",
+    "journal": "Chem. Sci.",
+    "year": 2026,
+    "doi": "10.1039/D6SC07988A",
+    "self_role": "first",
+    "kind": "perspective",
+    "summary": {
+      "en": "Counting nanopore events is not yet quantification: this Perspective sets out the measurement relationships, calibration evidence and uncertainty evaluation needed to infer molecular abundance reliably.",
+      "zh": "数到事件不等于定量：这篇 Perspective 梳理从纳米孔事件计数推断分子丰度所需的测量关系、校准证据与不确定度评估。"
+    },
+    "short_authors": [
+      "Xinjia Zhao",
+      "Jiarong Zhang",
+      "Xinghua Lu",
+      "Haijuan Qin",
+      "Guangyan Qing*"
+    ]
   },
   {
     "id": "pub-24",

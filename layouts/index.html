@@ -24,7 +24,7 @@
 {{ range hugo.Data.selected_publications.confirmed_ids }}
 {{ $matches := where hugo.Data.publications "id" . }}{{ if ne (len $matches) 1 }}{{ errorf "Invalid selected ID %s" . }}{{ end }}
 {{ range $matches }}{{ if not (in (slice "published" "in_press") .status) }}{{ errorf "Invalid publication status for selected ID %s" .id }}{{ end }}
-<article class="selected-paper"><div class="selected-meta"><span>{{ .year }}</span><span>{{ .journal }}</span><span class="paper-kind">{{ if eq .kind "review" }}{{ if $zh }}综述{{ else }}Review{{ end }}{{ else }}{{ if $zh }}研究论文{{ else }}Research article{{ end }}{{ end }}</span>{{ if eq .status "in_press" }}<span class="paper-status">{{ if $zh }}已接收 · 待刊{{ else }}Accepted · in press{{ end }}</span>{{ end }}</div>
+<article class="selected-paper"><div class="selected-meta"><span>{{ .year }}</span><span>{{ .journal }}</span><span class="paper-kind">{{ if eq .kind "review" }}{{ if $zh }}综述{{ else }}Review{{ end }}{{ else if eq .kind "perspective" }}{{ if $zh }}观点文章{{ else }}Perspective{{ end }}{{ else }}{{ if $zh }}研究论文{{ else }}Research article{{ end }}{{ end }}</span>{{ if eq .status "in_press" }}<span class="paper-status">{{ if $zh }}已接收 · 待刊{{ else }}Accepted · in press{{ end }}</span>{{ end }}</div>
 <div><h3>{{ if .doi }}<a href="https://doi.org/{{ .doi }}">{{ .title }}</a>{{ else }}<a href="{{ "publications/" | relLangURL }}#{{ .id }}">{{ .title }}</a>{{ end }}</h3><p>{{ index .summary $lang }}</p></div></article>
 {{ end }}{{ end }}
 </div><a class="text-link" href="{{ "publications/" | relLangURL }}">{{ $copy.publications }} →</a>

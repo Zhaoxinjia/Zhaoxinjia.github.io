@@ -34,7 +34,7 @@ for(const lang of ['en','zh'])for(const slug of ['', 'about','research','publica
  assert(tags.some(t=>t.tag.startsWith('<a ')&&t.a.hreflang===(lang==='en'?'zh-CN':'en-US')&&t.a.href===target),route+' corresponding translation');
  if(slug)assert(tags.some(t=>t.a['aria-current']==='page'&&t.a.href===route),route+' active nav');
  for(const t of tags.filter(t=>t.tag.startsWith('<img ')))assert('alt' in t.a,route+' image alt');
- if(slug==='publications')assert.equal((html.match(/id=["']?pub-\d+/g)||[]).length,25);
+ if(slug==='publications')assert.equal((html.match(/id=["']?pub-\d+/g)||[]).length,26);
 }
 const pubs=JSON.parse(fs.readFileSync(path.join(root,'data/publications.json')));
 assert.equal(new Set(pubs.map(p=>p.id)).size,pubs.length,'Duplicate publication IDs');
