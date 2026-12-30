@@ -2,8 +2,8 @@
   "en": {
     "role": "Research Assistant Professor",
     "affiliation": "Dalian Institute of Chemical Physics, Chinese Academy of Sciences",
-    "intro": "Nanopore single-molecule sensing, bioanalysis, and medical engineering.",
-    "summary": "Engineering nanopores with the PIToN model, repeatedly measuring individual molecules, and building the metrological framework that turns nanopore event counts into reliable quantification.",
+    "intro": "Nanopore single-molecule sensing.",
+    "summary": "High-sensitivity recognition of individual molecules, including protein modifications, glycan structures, and drug–DNA interactions. Single-molecule motion control through molecular ping-pong. Molecular dynamics and finite-element simulation to understand sensing mechanisms and guide nanopore design.",
     "research": "Research directions",
     "publications": "All publications",
     "about": "About me",
@@ -29,8 +29,8 @@
   "zh": {
     "role": "助理研究员",
     "affiliation": "中国科学院大连化学物理研究所",
-    "intro": "纳米孔单分子检测 · 生物分析 · 医工交叉",
-    "summary": "以 PIToN 模型指导纳米孔工程化，发展同一分子的重复测量，并建立把纳米孔事件计数转化为可靠定量的计量学框架。",
+    "intro": "纳米孔单分子检测",
+    "summary": "围绕纳米孔单分子检测，发展高灵敏度单分子识别方法，解析蛋白质修饰、糖链结构与药物–核酸相互作用；通过分子乒乓实现单分子运动控制；并结合分子动力学与有限元模拟，理解传感机制、指导纳米孔设计。",
     "research": "研究方向",
     "publications": "全部论文与稿件",
     "about": "关于我",
