@@ -103,7 +103,7 @@ languages:
 params:
   env: production
   title: "Xinjia Zhao"
-  description: "Personal academic website of Xinjia Zhao — PIToN-guided nanopore engineering, single-molecule sensing and simulation."
+  description: "Xinjia Zhao, Research Assistant Professor at DICP, CAS, working on nanopore single-molecule sensing, molecular ping-pong motion control, and theory and simulation."
   keywords: ["Xinjia Zhao", "nanopore", "single-molecule", "DICP", "CAS", "PIToN", "molecular dynamics", "finite-element simulation"]
   author: "Xinjia Zhao"
 
