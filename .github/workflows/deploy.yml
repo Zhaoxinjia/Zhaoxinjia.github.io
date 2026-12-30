@@ -61,7 +61,7 @@ jobs:
         run: |
           git clone --depth 1 --branch gh-pages \
             "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" /tmp/gh-pages
-          rsync -a --delete --exclude .git public/ /tmp/gh-pages/
+          rsync -a --checksum --delete --exclude .git public/ /tmp/gh-pages/
           touch /tmp/gh-pages/.nojekyll
           printf '* -text\n' > /tmp/gh-pages/.gitattributes
           cd /tmp/gh-pages
