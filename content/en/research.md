@@ -1,6 +1,6 @@
 ---
 title: "Research"
-description: "PIToN-guided nanopore engineering, repeated single-molecule measurements, and two independent molecular-dynamics and finite-element modules."
+description: "PIToN-guided nanopore engineering, repeated single-molecule measurements, simulation-guided mechanism, and the metrology of reliable nanopore quantification."
 draft: false
 ---
 
@@ -24,6 +24,6 @@ We develop core solid-state nanopore detection modules, low-current ionic-record
 
 ### 3. Mechanism and theory {#mechanistic-studies}
 
-Two independent modules constrain the same measurement. **Molecular dynamics** resolves the local chemistry of the pore—confinement, electrostatics, hydrogen bonding, van der Waals and hydrophobic contacts. **Finite-element (Poisson–Nernst–Planck) simulation** resolves transport and the electric field in the channel. Neither is a preprocessing step for the other; both are compared against measured ΔI and Δt, and both feed back into pore design.
+Two independent modules constrain the same measurement. **Molecular dynamics** resolves the local chemistry of the pore—confinement, electrostatics, hydrogen bonding, van der Waals and hydrophobic contacts. **Finite-element (Poisson–Nernst–Planck) simulation** resolves transport and the electric field in the channel. Neither is a preprocessing step for the other; both are compared against measured ΔI and Δt, and both feed back into pore design. Beyond mechanism, we ask what makes a nanopore measurement *quantitative*: our *Chemical Science* Perspective (2026) sets out the measurement relationships, calibration evidence, and uncertainty evaluation needed to move from event counts to reliable quantification.
 
 {{< research-figure "mechanism" >}}
