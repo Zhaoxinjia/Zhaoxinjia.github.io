@@ -112,7 +112,7 @@ def build_en():
                        'zhaoxinjia.github.io', s['contact'])]
     story += heading(s, 'RESEARCH INTERESTS')
     story.append(Paragraph(
-        'Nanopore single-molecule sensing and bioanalysis. Proposed the PIToN model for '
+        'Nanopore single-molecule sensing. Proposed the PIToN model for '
         'engineering aerolysin pores, achieving sub-dalton single-molecule discrimination of '
         'protein citrullination; developed new assays for neutral glycans, sialic-acid linkage '
         'isomers, and cisplatin–DNA adducts. Actively controlled, repeatedly readable '

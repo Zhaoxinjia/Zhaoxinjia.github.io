@@ -5,7 +5,7 @@ draft: false
 
 ## 联系与合作
 
-欢迎就纳米孔单分子检测、生物分析及医工交叉等方向开展学术交流与合作。
+欢迎就纳米孔单分子检测等方向开展学术交流与合作。
 
 - **邮箱**：[zhaoxinjia@dicp.ac.cn](mailto:zhaoxinjia@dicp.ac.cn)
 - **Google Scholar**：[Xinjia Zhao](https://scholar.google.com/citations?user=gJ9BsdAAAAAJ)
